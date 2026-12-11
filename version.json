@@ -1,7 +1,8 @@
 {
-  "latest": "1.0.10,
+  "latest": "1.0.10",
   "notes": [
-    "FIXED: BIRDS ON DOUBLE JUMP",
-    "IMPROVED: THE GOLDEN ROPE GLOW"
+    "BOOST UPGRADES",
+    "GLOBAL LEADERBOARD & CLOUD SAVE",
+    "BUGS FIXED"
   ]
 }
